@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.h5/
+.taro/
+*.db
+.env
+.env.local
+.DS_Store
+*.log

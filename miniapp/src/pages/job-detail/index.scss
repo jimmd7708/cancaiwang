@@ -1,0 +1,226 @@
+.job-detail {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.loading-text {
+  font-size: 28px;
+  color: #999;
+}
+
+.detail-content {
+  flex: 1;
+}
+
+.job-header-card {
+  background: linear-gradient(135deg, #FF6B35 0%, #FF8C5A 100%);
+  padding: 40px 32px;
+  color: #fff;
+}
+
+.job-title {
+  display: block;
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.job-salary {
+  display: block;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.job-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.job-tag {
+  font-size: 24px;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+}
+
+.job-location-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.location-icon {
+  font-size: 28px;
+}
+
+.location-text {
+  font-size: 26px;
+  opacity: 0.9;
+}
+
+.section-card {
+  background: #fff;
+  margin: 20px 24px;
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.section-title {
+  display: block;
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 24px;
+  padding-left: 16px;
+  border-left: 4px solid #FF6B35;
+}
+
+.benefits-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: calc(50% - 10px);
+}
+
+.benefit-icon {
+  font-size: 28px;
+  color: #52c41a;
+}
+
+.benefit-text {
+  font-size: 26px;
+  color: #666;
+}
+
+.description-box {
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.description-text {
+  font-size: 28px;
+  color: #666;
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+.company-info {
+  margin-top: 8px;
+}
+
+.company-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.company-logo {
+  width: 96px;
+  height: 96px;
+  line-height: 96px;
+  text-align: center;
+  background: linear-gradient(135deg, #FF6B35 0%, #FF8C5A 100%);
+  border-radius: 12px;
+  font-size: 48px;
+}
+
+.company-detail {
+  flex: 1;
+}
+
+.company-name {
+  display: block;
+  font-size: 30px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.company-meta {
+  font-size: 24px;
+  color: #999;
+}
+
+.address-box {
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.address-text {
+  font-size: 28px;
+  color: #666;
+}
+
+.bottom-spacing {
+  height: 160px;
+}
+
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding: 16px 24px;
+  padding-bottom: calc(16px + env(safe-area-inset-bottom));
+  border-top: 1px solid #eee;
+  gap: 20px;
+}
+
+.action-btns {
+  display: flex;
+  gap: 32px;
+}
+
+.action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.action-icon {
+  font-size: 40px;
+}
+
+.action-text {
+  font-size: 22px;
+  color: #666;
+}
+
+.apply-btn {
+  flex: 1;
+  height: 88px;
+  line-height: 88px;
+  text-align: center;
+  background: linear-gradient(135deg, #FF6B35 0%, #FF8C5A 100%);
+  border-radius: 44px;
+}
+
+.apply-text {
+  font-size: 32px;
+  font-weight: 500;
+  color: #fff;
+}

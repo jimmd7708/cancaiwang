@@ -1,0 +1,54 @@
+{
+  "name": "cancai-miniapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "餐才网 - 餐饮行业AI招聘平台（微信小程序/抖音小程序/H5）",
+  "templateInfo": {
+    "name": "default",
+    "typescript": true,
+    "css": "sass"
+  },
+  "scripts": {
+    "build:weapp": "taro build --type weapp",
+    "build:tt": "taro build --type tt",
+    "build:h5": "taro build --type h5",
+    "dev:weapp": "npm run build:weapp -- --watch",
+    "dev:tt": "npm run build:tt -- --watch",
+    "dev:h5": "npm run build:h5 -- --watch"
+  },
+  "browserslist": [
+    "last 3 versions",
+    "Android >= 4.1",
+    "ios >= 8"
+  ],
+  "author": "",
+  "dependencies": {
+    "@babel/runtime": "^7.7.7",
+    "@tarojs/components": "3.6.30",
+    "@tarojs/helper": "3.6.30",
+    "@tarojs/plugin-framework-react": "3.6.30",
+    "@tarojs/plugin-platform-h5": "3.6.30",
+    "@tarojs/plugin-platform-tt": "3.6.30",
+    "@tarojs/plugin-platform-weapp": "3.6.30",
+    "@tarojs/react": "3.6.30",
+    "@tarojs/runtime": "3.6.30",
+    "@tarojs/shared": "3.6.30",
+    "@tarojs/taro": "3.6.30",
+    "axios": "^1.6.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "zustand": "^4.4.7"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.8.0",
+    "@pmmmwh/react-refresh-webpack-plugin": "^0.6.2",
+    "@tarojs/cli": "3.6.30",
+    "@tarojs/webpack5-runner": "3.6.30",
+    "@types/react": "^18.0.0",
+    "@types/webpack-env": "^1.13.6",
+    "babel-preset-taro": "3.6.30",
+    "sass": "^1.69.0",
+    "typescript": "^5.1.0",
+    "webpack": "5.78.0"
+  }
+}
